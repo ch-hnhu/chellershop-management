@@ -24,3 +24,5 @@
 # IDE
 .vscode/
 .idea/
+
+/notes/
